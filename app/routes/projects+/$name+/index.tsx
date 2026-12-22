@@ -1,6 +1,5 @@
-import { json, Link, useLoaderData } from "@remix-run/react";
+import { Link, type LoaderFunctionArgs, useLoaderData } from "react-router";
 
-import type { LoaderFunctionArgs } from "@remix-run/node";
 import { getProject } from "~/services/database.server";
 import { Separator } from "~/components/ui/separator";
 import {

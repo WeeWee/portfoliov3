@@ -1,4 +1,4 @@
-import { Link, useLocation } from "@remix-run/react";
+import { Link, type LinkProps, useLocation } from "react-router";
 import { ThemeToggle } from "./theme-toggle";
 import {
 	NavigationMenu,
@@ -7,7 +7,6 @@ import {
 	NavigationMenuList,
 	navigationMenuTriggerStyle,
 } from "./ui/navigation-menu";
-import { RemixLinkProps } from "@remix-run/react/dist/components";
 import { cn } from "~/lib/utils";
 import {
 	BriefcaseBusinessIcon,
@@ -90,7 +89,7 @@ export function Navbar() {
 	);
 }
 
-const ListItem = (props: RemixLinkProps & { pathname: string }) => {
+const ListItem = (props: LinkProps & { pathname: string }) => {
 	return (
 		<Link
 			{...props}

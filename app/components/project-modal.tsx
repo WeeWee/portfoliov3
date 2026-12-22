@@ -10,7 +10,7 @@ import {
 	DialogClose,
 	Dialog,
 } from "./ui/dialog";
-import { Link } from "@remix-run/react";
+import { Link } from "react-router";
 
 export function ProjectModal({ project }: { project: Project }) {
 	const emojis = ["🚀", "🔥", "🌟", "💻"];

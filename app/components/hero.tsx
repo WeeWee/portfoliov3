@@ -1,6 +1,6 @@
 import { MapPinIcon, CrownIcon, Crown, SparklesIcon } from "lucide-react";
 import { Card, CardContent } from "./ui/card";
-import { Link } from "@remix-run/react";
+import { Link } from "react-router";
 import { skills } from "~/routes/about";
 import { Skill } from "./skill";
 

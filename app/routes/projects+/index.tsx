@@ -1,5 +1,4 @@
-import { LoaderFunctionArgs } from "@remix-run/node";
-import { useLoaderData } from "@remix-run/react";
+import { type LoaderFunctionArgs, useLoaderData } from "react-router";
 
 import { getProjects } from "~/services/database.server";
 import { ProjectCard } from "~/components/project-card";
