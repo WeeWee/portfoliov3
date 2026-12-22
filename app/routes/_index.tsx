@@ -1,7 +1,12 @@
-import type { LoaderFunctionArgs, MetaFunction } from "@remix-run/node";
 import { Hero } from "~/components/hero";
 import { Button } from "~/components/ui/button";
-import { json, Link, useLoaderData } from "@remix-run/react";
+import {
+	data,
+	Link,
+	type LoaderFunctionArgs,
+	type MetaFunction,
+	useLoaderData,
+} from "react-router";
 import { getProjects } from "~/services/database.server";
 import { ProjectCard } from "~/components/project-card";
 import { CodeIcon, CodeXmlIcon } from "lucide-react";
@@ -32,7 +37,7 @@ export const meta: MetaFunction = () => {
 export async function loader({ request }: LoaderFunctionArgs) {
 	const projects = await getProjects(3);
 	console.log(projects);
-	return json(projects, {
+	return data(projects, {
 		headers: { "Cache-Control": "public, max-age=3600" },
 	});
 }

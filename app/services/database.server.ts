@@ -8,7 +8,7 @@ const client = createClient({
 	authToken: process.env.TURSO_AUTH_TOKEN!,
 });
 export const db = drizzle(client, { schema: { projects } });
-export const getProjects = async (length: number = 0) => {
+export const getProjects = async (length?: number) => {
 	return (
 		await db.query.projects.findMany({
 			where: (project, { eq }) => eq(project.active, true),

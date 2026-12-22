@@ -1,5 +1,5 @@
 import { Project } from "~/lib/schema";
-import { Link, useLocation, useSearchParams } from "@remix-run/react";
+import { Link, useLocation, useSearchParams } from "react-router";
 import { ProjectModal } from "~/components/project-modal";
 import { Button } from "~/components/ui/button";
 import dayjs from "dayjs";
@@ -40,7 +40,7 @@ export function ProjectCard({
 			ref={ref}
 			className={cn(
 				" snap-start flex flex-col",
-				isSelected && "ring ring-ring "
+				isSelected && "ring-3 ring-ring "
 			)}
 		>
 			<CardHeader>

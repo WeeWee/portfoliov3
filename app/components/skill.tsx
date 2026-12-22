@@ -15,7 +15,7 @@ export function Skill({ tech, i }: { tech: string; i: number }) {
 				>
 					<p>{tech} </p>
 					{topSkill && (
-						<CrownIcon className="w-4 h-4 absolute -top-1 -right-1 rotate-[25deg]  dark:animate-crown-dark animate-crown-light  transition " />
+						<CrownIcon className="w-4 h-4 absolute -top-1 -right-1 transform-[rotate(25deg)] dark:animate-crown-dark animate-crown-light  transition " />
 					)}
 				</CardContent>
 			</Card>

@@ -1,4 +1,4 @@
-import { json, type ActionFunctionArgs } from "@remix-run/node";
+import { data as json, type ActionFunctionArgs } from "react-router";
 import { verify_signature } from "~/lib/verifyWebhook";
 import {
 	addProject,

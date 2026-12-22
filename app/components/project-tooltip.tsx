@@ -1,6 +1,6 @@
 import { Project } from "~/lib/schema";
 import { Button } from "./ui/button";
-import { Link } from "@remix-run/react";
+import { Link } from "react-router";
 import {
 	Tooltip,
 	TooltipContent,

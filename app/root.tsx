@@ -8,7 +8,8 @@ import {
 	ScrollRestoration,
 	useLoaderData,
 	useRouteError,
-} from "@remix-run/react";
+	type LoaderFunctionArgs,
+} from "react-router";
 import "~/tailwind.css";
 import { Navbar } from "./components/navbar";
 import {
@@ -18,7 +19,6 @@ import {
 	useTheme,
 } from "remix-themes";
 import { themeSessionResolver } from "./services/sessions.server";
-import { LoaderFunctionArgs } from "@remix-run/node";
 import clsx from "clsx";
 import { Button } from "./components/ui/button";
 import { useEffect } from "react";

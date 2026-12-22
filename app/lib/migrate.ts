@@ -34,6 +34,7 @@ const seedDatabase = async () => {
 					.insert(projects)
 					.values({
 						...repo,
+						id: Number(repo.id),
 						homepage_url: repo.homepage!,
 						idea: null,
 						tech_stack: null,

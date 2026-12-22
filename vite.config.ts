@@ -1,16 +1,17 @@
-import { vitePlugin as remix } from "@remix-run/dev";
-import { remixDevTools } from "remix-development-tools";
+import { reactRouter } from "@react-router/dev/vite";
+import tailwindcss from "@tailwindcss/vite";
 import { defineConfig } from "vite";
-import tsconfigPaths from "vite-tsconfig-paths";
-import { installGlobals } from "@remix-run/node";
-
-import remixConfig from "./remix.config.mjs";
-
-installGlobals();
 
 export default defineConfig({
 	server: {
 		port: 3000,
 	},
-	plugins: [, remix(remixConfig), tsconfigPaths()],
+	resolve: {
+		tsconfigPaths: true,
+	},
+	// Scan all routes up front so a cold dev start doesn't re-optimize (and reload) mid-navigation.
+	optimizeDeps: {
+		entries: ["./app/entry.client.tsx", "./app/root.tsx", "./app/routes/**/*.tsx"],
+	},
+	plugins: [tailwindcss(), reactRouter()],
 });
